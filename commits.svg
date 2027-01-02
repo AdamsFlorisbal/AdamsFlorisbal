@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="270" viewBox="0 0 410 270" role="img" aria-label="Últimos commits públicos">
+<style>text{font-family:-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#eaf0fb}.s{fill:#9fb0cf}.b{font-weight:600}</style>
+<rect x=".5" y=".5" width="409" height="269" rx="14" fill="#0a0f1c" stroke="#22304f"/>
+<text x="24" y="42" font-size="17" font-weight="700">Últimos commits públicos</text>
+<circle cx="29" cy="73" r="4.5" fill="#4a88f7"/><path d="M29 82V114" stroke="#22304f" stroke-width="2"/>
+<text x="46" y="78" font-size="14" class="b">Novo layout com calendário de contribuições…</text>
+<text x="46" y="97" font-size="12.5" class="s">ccs-hc · 23 dez</text>
+<circle cx="29" cy="123" r="4.5" fill="#4a88f7"/><path d="M29 132V164" stroke="#22304f" stroke-width="2"/>
+<text x="46" y="128" font-size="14" class="b">Refaz o perfil com cards de commits e dados…</text>
+<text x="46" y="147" font-size="12.5" class="s">AdamsFlorisbal · 23 dez</text>
+<circle cx="29" cy="173" r="4.5" fill="#4a88f7"/><path d="M29 182V214" stroke="#22304f" stroke-width="2"/>
+<text x="46" y="178" font-size="14" class="b">Atualiza README do perfil e workflow da cob…</text>
+<text x="46" y="197" font-size="12.5" class="s">AdamsFlorisbal · 22 dez</text>
+<circle cx="29" cy="223" r="4.5" fill="#4a88f7"/>
+<text x="46" y="228" font-size="14" class="b">Refaz o site como portfólio</text>
+<text x="46" y="247" font-size="12.5" class="s">ccs-hc · 22 dez</text>
+</svg>
